@@ -18,7 +18,7 @@ function Header() {
             </Link>
         </div>
         <div className="right-side">
-            <img src="./public/images/header-image.png" alt="Products" />
+            <img src="/images/header-image.png" alt="Products" />
         </div>
     </div>
     </header>
