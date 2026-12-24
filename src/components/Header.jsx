@@ -8,9 +8,8 @@ function Header() {
     <header>
         <div className="inner-content">
         <div className="left-side">
-            <h2>Dê Um Novo Estilo ao Seu Trabalho!</h2>
-            <p>Sucesso nem sempre tem haver com grandeza. Tem haver com
-                consistência. A grandeza virá.
+            <h2>A Tecnologia Que Acompanha o Seu Ritmo.</h2>
+            <p>Os melhores dispositivos e acessórios tech com qualidade e entrega rápida para fazer um upgrade no seu Setup.
             </p>
             <Link to="/products" className='see-more-btn'>
                 <span>Ver produtos</span>
