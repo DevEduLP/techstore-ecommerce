@@ -5,10 +5,14 @@ function Footer() {
     <footer>
         <div className="page-inner-content content">
             <div className="download-options">
-                <p>Baixe o aplivativo para Android e iOS</p>
+                <b>Baixe o aplivativo para Android e iOS</b>
                 <div>
-                    <img src="/images/app-store.png" alt="App Store download" />
-                    <img src="/images/play-store.png" alt="Play Store download" />
+                    <a href="https://www.apple.com/br/store">
+                     <img src="/images/app-store.png" alt="App Store download" />
+                    </a>
+                    <a href="https://play.google.com/store/apps">
+                     <img src="/images/play-store.png" alt="Play Store download" />
+                    </a>
                 </div>
             </div>
 
